@@ -1,0 +1,54 @@
+Javascript : 
+
+- A technology that we use to create website 
+
+- 3 Technology use to create a website : HTML CSS JAVASCRIPT 
+  HTML creates the content : creates buttons imgs text and all 
+  CSS changes the appearance of the website 
+  JAVASCRIPT makes it interactive 
+
+- What is JavaScript ? : - giving instructions to a computer & 
+  the computer follows our instructions
+
+- JavaScript is case Sensitive 
+
+Ex1 : Modify the webpage : 
+
+document.body.innerHtml = 'Hello KP'
+ans : 'Hello KP'
+   
+
+- String : 
+- Concatenation : Combine string together 
+- type coercion (automatic type conversion) : 'hello' + 3 = 'hello3'
+- Interpolation = insert value directly into a string 
+
+
+* What is a Variable ? 
+- variable = a container 
+we can save a value and then use it later 
+
+* What is a Functions ?
+- A function lets us reusable code 
+- Functions make our code easier to update 
+Note : Not run anything after return statement 
+
+- Return Statement : gets a value out of a function
+- Parameter : puts a value into a function
+
+* What is an object ?
+- An object groups multiple values together
+- Why we use : object make our code more organized
+
+* localStorage : save values more permanently
+
+- variables are temporary
+if we refresh / close the page, all the variables are deleted
+
+- We can't compare objects directly
+
+DOM :
+* Method = function saved inside an object
+* document.querySelector() : lets us get any element from the page and put it inside javascript
+
+- DOM combines JS & HTML together. It gives JS full control of the webpage 

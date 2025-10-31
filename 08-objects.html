@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      /*
+        const product = {
+            name : 'socks',
+            price : 1000
+        };
+        console.log(typeof product);
+        console.log(product.name);
+        console.log(product.price);
+
+        product.name = 'cotton socks';
+        console.log(product);
+
+        product.newProperty = true;
+        console.log(product);
+
+        delete product.newProperty;
+        console.log(product);
+        */
+
+      /*
+        const product2 = {
+            name: 'shirt',
+            ['delivery-time']: '1 day',
+            rating: {
+                stars: 4.5,
+                count: 87
+            },
+            fun: function function1() {
+                console.log('function inside object');
+            }
+        };
+        console.log(product2);
+        console.log(product2.name); // dot notation
+        console.log(product2['name']); // bracket notation
+        console.log(product2['delivery-time']);
+        console.log(product2.rating.count);
+        product2.fun();
+
+        // log is a function that is saved inside object 
+        console.log(typeof console.log);
+
+        console.log(JSON.stringify(product2));
+
+        const jsonString = JSON.stringify(product2);
+        console.log(JSON.parse(jsonString));
+        */
+
+      console.log("hello".length);
+      console.log("hello".toUpperCase());
+
+      const object1 = {
+        message: "hello",
+      };
+
+      const object2 = object1;
+
+      object1.message = "Good Job!";
+      console.log(object1);
+      console.log(object2);
+
+      const object3 = {
+        message: "Good Job!",
+      };
+
+      // objects are references, so object3 also contains the reference
+      // this code compares the references not the value inside
+      // false : here obj3 & obj1 are different references that's why result is false
+      console.log(object3 === object1);
+
+      // object2 has a same reference as object1 : const object2 = object1;
+      console.log(object2 === object1);
+
+      const object4 = {
+        message: "Good Job",
+        price: 799,
+      };
+
+      // const message = object4.message;
+      const { message, price } = object4;
+      console.log(message);
+      console.log(price);
+
+      /*
+      const product = {
+        name: "basketball",
+        price: 2095,
+      };
+      console.log(product.name);
+
+      product.price = product.price + 500;
+
+      console.log(product);
+      console.log(product.price);
+
+      product["delivery-time"] = "3 days";
+      console.log(product);
+
+      function comparePrice(product1, product2) {
+        if (product1.price < product2.price) {
+          return product1;
+        } else {
+          return product2;
+        }
+      }
+      const product1 = {
+        name: "basketball",
+        price: 2000,
+      };
+      const product2 = {
+        name: "soccer ball",
+        price: 1500,
+      };
+      const cheapProduct = comparePrice(product1, product2);
+      console.log(cheapProduct);
+
+      function isSameProduct(product3, product4) {
+        if (
+          (product3.name && product3.price) ===
+          (product4.name && product4.price)
+        ) {
+          return true;
+        } else {
+          return false;
+        }
+      }
+      const product3 = {
+        name: "basketball",
+        price: 2000,
+      };
+
+      const product4 = {
+        name: "basketball",
+        price: 1500,
+      };
+      console.log(isSameProduct(product3, product4));
+
+      let greeting = "Good Morning";
+      let lowerGreeting = greeting.toLowerCase();
+      console.log(lowerGreeting);
+
+      let text = "test";
+      let repeated = text.repeat(2);
+      console.log(repeated);
+      */
+    </script>
+  </body>
+</html>
