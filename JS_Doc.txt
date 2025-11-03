@@ -52,3 +52,7 @@ DOM :
 * document.querySelector() : lets us get any element from the page and put it inside javascript
 
 - DOM combines JS & HTML together. It gives JS full control of the webpage 
+
+Arrays : 
+- another type of value
+- represents a list of values 
